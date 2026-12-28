@@ -12,6 +12,7 @@ Welcome to my portfolio! Here, I document a summary of my projects in the data f
 |---|---|---|---|---|
 | HTTP Headers Scanner | Python |  |  |  |
 | Password Vault | Python |  |  |  |  |
+| Phishing URL Scanner | Python |  |  |  |
 | Network Traffic Analyser | Python |---|---|---|
 | Linux CIS Hardening Auditor | Python |---|---|---|
 | Honeypot Network |---|---|---|---|
